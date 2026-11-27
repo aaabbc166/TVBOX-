@@ -10,6 +10,33 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "slapibf_xml",
+      "name": "SL采集（XML）",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "slapibf_json",
+      "name": "SL采集（JSON）",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jp98",
+      "name": "JP98资源",
+      "type": 1,
+      "api": "https://jp98.vip/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [
@@ -79,7 +106,9 @@
     { "name": "淘片", "type": 1, "url": "https://jx.yparse.com/index.php?url=" },
     { "name": "盘古", "type": 1, "url": "https://www.playm3u8.cn/jiexi.php?url=" },
     { "name": "线路3", "type": 1, "url": "https://jx.yparse.com/index.php?url=" },
-    { "name": "线路3", "type": 1, "url": "https://jx.yparse.com/index.php?url=" }
+    { "name": "线路3", "type": 1, "url": "https://jx.yparse.com/index.php?url=" },
+    { "name": "SLSL解析", "type": 1, "url": "https://slslplay.com/?url=" },
+    { "name": "JP998解析", "type": 1, "url": "https://jp998.vip/?url=" }
   ],
   "flags": [
     "youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou",
