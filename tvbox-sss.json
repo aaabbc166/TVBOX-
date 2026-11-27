@@ -12,15 +12,7 @@
       "filterable": 1
     },
     {
-      "key": "slapibf_xml",
-      "name": "SL采集（XML）",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
+
       "key": "slapibf_json",
       "name": "SL采集（JSON）",
       "type": 1,
